@@ -1,0 +1,15 @@
+#root {
+  padding: 0.5rem;
+  text-align: center;
+}
+.progress-bar-container{
+  border:1px solid black;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #f3f3f3;
+}
+
+.inner {
+  color: white;
+  background-color: green;
+}
